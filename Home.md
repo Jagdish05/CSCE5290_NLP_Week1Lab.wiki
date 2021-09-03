@@ -12,6 +12,8 @@ Q1. Why we use stopwords? Why stopwords are not necessary for NLP frequency dist
 Q2. Based on high frequency words what information you can extract from the graph?
 * We can get the idea of most frequent words and even can say that what's words are use more and less frequent
 
+![](https://github.com/Jagdish05/CSCE5290_NLP_Week1Lab/blob/main/WithoutStopWords.png)
+
 Q3. Can you provide different visualization for frequency distribution? If yes, please perform. If no, why?
 * Yes, we can do bar chart and even i think we can perform others too.
 * For that we need to convert FreqDist to dataframe
