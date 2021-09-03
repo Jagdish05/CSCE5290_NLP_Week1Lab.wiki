@@ -15,3 +15,4 @@ Q2. Based on high frequency words what information you can extract from the grap
 Q3. Can you provide different visualization for frequency distribution? If yes, please perform. If no, why?
 * Yes, we can do bar chart and even i think we can perform others too.
 * For that we need to convert FreqDist to dataframe
+![BarGraph.png](https://github.com/Jagdish05/CSCE5290_NLP_Week1Lab/blob/main/BarGraph.png)
