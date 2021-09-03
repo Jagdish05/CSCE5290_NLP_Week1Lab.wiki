@@ -1,6 +1,6 @@
 Welcome to the CSCE5290_NLP_Week1Lab wiki!
 
-### ## Week 1 Lab
+### Week 1 Lab
 
 JagdishKumar Katariya, Akansha Goel, Jayden To, Ellie
 
